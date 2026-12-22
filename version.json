@@ -1,0 +1,8 @@
+{
+    "app_name":  "TIT-Voice Studio",
+    "version":  "13.2.0",
+    "build":  1320,
+    "ota_manifest_url":  "https://raw.githubusercontent.com/truong787833/tit-voice-studio-ota/main/version.json",
+    "download_url":  "https://github.com/truong787833/tit-voice-studio-ota/releases/download/v13.2.0/update_v13.2.0.zip",
+    "changelog":  "Bổ sung hệ thống Bản quyền theo từng máy (liên kết Web Key trên điện thoại), Cập nhật tự động OTA qua GitHub, và hộp thoại Lưu file gốc Windows (WAV/MP3/MP4 16:9 \u0026 9:16)."
+}
